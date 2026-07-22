@@ -1,0 +1,6 @@
+{
+  "name": "AURA Essentials",
+  "description": "Minimalist everyday design objects with full customer storefront, secure authentication gateway, persistent order logs database, and exclusive administrator system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
